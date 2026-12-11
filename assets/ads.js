@@ -5,8 +5,8 @@
 window.HF_ADS = {
   enabled: false,
   scripts: [
-    // 'https://ejs2.mowplayer.com/XXXXXXXXXXXX/mow.js',
-    // 'https://ejs.mowplayer.com/js/player/XXXXXXXXXX.js'
+    'https://ejs2.mowplayer.com/364069991516/mow.js',
+    'https://ejs.mowplayer.com/js/player/mb3Bd0VZwj.js'
   ],
   setup: function () {}
 };
