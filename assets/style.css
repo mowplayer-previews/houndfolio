@@ -34,7 +34,7 @@ nav.primary a.sub{font-weight:400;color:var(--muted)}
 .sh h2{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(24px,2.6vw,30px);letter-spacing:-.01em}
 .sh a{font-size:14px;font-weight:600}
 .grid{display:grid;gap:28px 22px}
-.g4{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.g4{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .g3{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
 .g3s{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
 /* lead */
@@ -64,7 +64,7 @@ nav.primary a.sub{font-weight:400;color:var(--muted)}
 .gcard h3{margin:0;font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.2}
 .gcard p{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
 /* collections */
-.cols4{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.cols4{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .col{position:relative;overflow:hidden;aspect-ratio:7/9;color:#fff;display:block;background:#222}
 .col img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .col::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.75))}
