@@ -1,4 +1,6 @@
+OWNERDOMAIN=mowplayer.com
 # Mowplayer
+google.com, pub-9219954761243535, DIRECT, f08c47fec0942fa0
 google.com, pub-9219954761243535, RESELLER, f08c47fec0942fa0
 google.com, pub-6864402317197092, RESELLER, f08c47fec0942fa0
 google.com, pub-5081196879566290, RESELLER, f08c47fec0942fa0
